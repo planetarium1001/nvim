@@ -23,6 +23,7 @@ return {
 
 					if
 						vim.bo[buf].ft == "Outline"
+						or vim.bo[buf].ft == "alpha"
 						or vim.bo[buf].ft == "OverseerList"
 						or vim.bo[buf].ft == "OverseerOutput"
 					then
