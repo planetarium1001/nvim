@@ -139,9 +139,9 @@ return {
 		map({ "n", "x" }, "[S", function()
 			mc.diagnosticSkipCursor(-1)
 		end, vim.tbl_extend("force", opts, { desc = "Skip previous diagnostic" }))
-		map({ "n", "x" }, "md", function()
-			mc.diagnosticMatchCursors({ severity = vim.diagnostic.severity.ERROR })
-		end, vim.tbl_extend("force", opts, { desc = "Add cursors to errors in range" }))
+		-- map({ "n", "x" }, "md", function()
+		-- 	mc.diagnosticMatchCursors({ severity = vim.diagnostic.severity.ERROR })
+		-- end, vim.tbl_extend("force", opts, { desc = "Add cursors to errors in range" }))
 
 		-- Multicursor layer keymaps (only active when cursors enabled)
 		mc.addKeymapLayer(function(layerSet)

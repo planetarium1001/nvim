@@ -30,13 +30,13 @@ return {
 
 		-- Set menu
 		dashboard.section.buttons.val = {
-			dashboard.button("e", "  > New file", ":ene <BAR> startinsert <CR>"),
-			dashboard.button("f", "󰈞  > Find file", ":cd ~ | Telescope find_files<CR>"),
-			dashboard.button("r", "  > Recent", ":Telescope oldfiles<CR>"),
-			dashboard.button("s", "  > Settings", ":Oil ~/.config/nvim/<CR>"),
-			dashboard.button("l", "󰒲  > Lazy", ":Lazy<CR>"),
-			dashboard.button("m", "󰆧  > Mason", ":Mason<CR>"),
-			dashboard.button("q", "󰅙  > Quit", ":qa<CR>"),
+			dashboard.button("w", "  > Ne(w) file", ":ene <BAR> startinsert <CR>"),
+			dashboard.button("f", "󰈞  > (f)ind file", ":cd ~ | Telescope find_files<CR>"),
+			dashboard.button("r", "  > (r)ecent", ":Telescope oldfiles<CR>"),
+			dashboard.button("s", "  > (s)ettings", ":Oil ~/.config/nvim/<CR>"),
+			dashboard.button("l", "󰒲  > (l)azy", ":Lazy<CR>"),
+			dashboard.button("a", "󰆧  > M(a)son", ":Mason<CR>"),
+			dashboard.button("q", "󰅙  > (q)uit", ":qa<CR>"),
 		}
 
 		alpha.setup(dashboard.opts)
